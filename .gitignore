@@ -1,0 +1,14 @@
+# Local environment credentials
+.env
+
+# FAISS index and metadata
+*.index
+*.pkl
+
+# Python compilation cache
+__pycache__/
+*.pyc
+
+# Local IDE configuration
+.idea/
+.vscode/

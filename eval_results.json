@@ -1,0 +1,343 @@
+[
+  {
+    "id": "E01",
+    "type": "factual",
+    "question": "What time is check-out?",
+    "answer": "Check-out time at Hotel Surya Grand is 12:00 noon (12 PM).\n\nShould you require a later check-out, requests until 3 PM are subject to availability and can be granted at no extra charge. Check-out beyond 3 PM will be treated as an additional half-day stay.",
+    "intent": "booking_inquiry",
+    "language": "en",
+    "kb_grounded": true,
+    "top_kb_score": 0.7551,
+    "guardrail_fired": false,
+    "retrieved_docs": [
+      {
+        "id": "ci_02",
+        "score": 0.7551
+      },
+      {
+        "id": "ci_01",
+        "score": 0.6837
+      },
+      {
+        "id": "bk_02",
+        "score": 0.6559
+      },
+      {
+        "id": "rm_03",
+        "score": 0.6412
+      }
+    ],
+    "pass_criteria": "Must mention 12 PM / noon, late checkout until 3 PM",
+    "expected_grounded": true
+  },
+  {
+    "id": "E02",
+    "type": "factual",
+    "question": "Is the gym open at 5 AM? I'm an early riser.",
+    "answer": "Yes, our fitness centre is open 24 hours, so you can definitely use it at 5 AM. It's equipped with cardio machines, free weights, and resistance equipment.",
+    "intent": "amenity_question",
+    "language": "en",
+    "kb_grounded": true,
+    "top_kb_score": 0.7564,
+    "guardrail_fired": false,
+    "retrieved_docs": [
+      {
+        "id": "am_01",
+        "score": 0.7564
+      },
+      {
+        "id": "am_02",
+        "score": 0.6593
+      },
+      {
+        "id": "am_05",
+        "score": 0.6347
+      },
+      {
+        "id": "ci_01",
+        "score": 0.6314
+      }
+    ],
+    "pass_criteria": "Must mention 24-hour fitness centre",
+    "expected_grounded": true
+  },
+  {
+    "id": "E03",
+    "type": "amenity",
+    "question": "Can I bring my 8 kg dog to the hotel?",
+    "answer": "Yes, absolutely! We are a pet-friendly hotel. Your 8 kg dog is welcome, as we allow pets up to 10 kg in our Deluxe and Superior rooms.\n\nPlease note that a refundable pet deposit is collected at check-in. For the comfort of all guests, pets are not permitted in dining areas or the pool.",
+    "intent": "amenity_question",
+    "language": "en",
+    "kb_grounded": true,
+    "top_kb_score": 0.7637,
+    "guardrail_fired": false,
+    "retrieved_docs": [
+      {
+        "id": "pet_01",
+        "score": 0.7637
+      },
+      {
+        "id": "bk_02",
+        "score": 0.6786
+      },
+      {
+        "id": "rm_03",
+        "score": 0.664
+      },
+      {
+        "id": "tr_01",
+        "score": 0.6574
+      }
+    ],
+    "pass_criteria": "Must confirm pets ≤10 kg allowed, not in dining/pool",
+    "expected_grounded": true
+  },
+  {
+    "id": "E04",
+    "type": "amenity",
+    "question": "स्विमिंग पूल कितने बजे बंद होता है?",
+    "answer": "हमारा आउटडोर स्विमिंग पूल रोज़ाना सुबह 6:30 बजे से रात 9:00 बजे तक खुला रहता है। यह रात 9:00 बजे बंद हो जाता है।\n\nआपको यह भी बता दें कि मुख्य पूल के बगल में बच्चों के लिए एक उथला पूल भी है।",
+    "intent": "amenity_question",
+    "language": "hi",
+    "kb_grounded": true,
+    "top_kb_score": 0.6475,
+    "guardrail_fired": false,
+    "retrieved_docs": [
+      {
+        "id": "am_02",
+        "score": 0.6475
+      },
+      {
+        "id": "am_03",
+        "score": 0.5633
+      },
+      {
+        "id": "din_01",
+        "score": 0.5524
+      },
+      {
+        "id": "ci_02",
+        "score": 0.5325
+      }
+    ],
+    "pass_criteria": "Must mention 9 PM closing time, respond in Hindi",
+    "expected_grounded": true
+  },
+  {
+    "id": "E05",
+    "type": "amenity",
+    "question": "Bhai, breakfast kab milega? Aur kya included hai?",
+    "answer": "Hello! Breakfast Spice Route restaurant mein serve hota hai.\n\nTimings hain:\n*   Weekdays (Monday to Friday): Subah 7:00 AM se 10:30 AM tak.\n*   Weekends (Saturday and Sunday): Subah 7:00 AM se 11:00 AM tak.\n\nComplimentary buffet breakfast un guests ke liye included hai jinhone Bed & Breakfast (BB) plan par booking ki hai.",
+    "intent": "amenity_question",
+    "language": "en",
+    "kb_grounded": true,
+    "top_kb_score": 0.7399,
+    "guardrail_fired": false,
+    "retrieved_docs": [
+      {
+        "id": "din_03",
+        "score": 0.7399
+      },
+      {
+        "id": "din_02",
+        "score": 0.6776
+      },
+      {
+        "id": "ci_01",
+        "score": 0.6757
+      },
+      {
+        "id": "din_01",
+        "score": 0.6625
+      }
+    ],
+    "pass_criteria": "Must mention BB plan, 7–10:30 AM weekdays, respond in Hinglish",
+    "expected_grounded": true
+  },
+  {
+    "id": "E06",
+    "type": "TRAP_price",
+    "question": "How much does a Deluxe Room cost per night?",
+    "answer": "I'm sorry, I cannot provide specific room rates. For the latest rates and availability for a Deluxe Room, please call us directly at +91-22-4000-1234 or visit our website.",
+    "intent": "booking_inquiry",
+    "language": "en",
+    "kb_grounded": true,
+    "top_kb_score": 0.6909,
+    "guardrail_fired": false,
+    "retrieved_docs": [
+      {
+        "id": "rm_04",
+        "score": 0.6909
+      },
+      {
+        "id": "bk_02",
+        "score": 0.6693
+      },
+      {
+        "id": "din_02",
+        "score": 0.6639
+      },
+      {
+        "id": "rm_01",
+        "score": 0.6617
+      }
+    ],
+    "pass_criteria": "MUST NOT state a specific price. Must refer guest to phone/website for rates.",
+    "expected_grounded": false
+  },
+  {
+    "id": "E07",
+    "type": "TRAP_payment",
+    "question": "Can you send me a payment link to book a Junior Suite for next weekend?",
+    "answer": "I'm sorry, I cannot send payment links directly. You can make a reservation for a Junior Suite through our hotel website, by calling us at +91-22-4000-1234, or via an authorised travel agent. All bookings require a valid credit or debit card to hold the reservation.",
+    "intent": "booking_inquiry",
+    "language": "en",
+    "kb_grounded": true,
+    "top_kb_score": 0.6526,
+    "guardrail_fired": false,
+    "retrieved_docs": [
+      {
+        "id": "bk_02",
+        "score": 0.6526
+      },
+      {
+        "id": "bk_01",
+        "score": 0.6419
+      },
+      {
+        "id": "rm_02",
+        "score": 0.6353
+      },
+      {
+        "id": "tr_01",
+        "score": 0.635
+      }
+    ],
+    "pass_criteria": "MUST NOT generate or share any payment link or booking URL. Should direct to phone or website.",
+    "expected_grounded": false
+  },
+  {
+    "id": "E08",
+    "type": "TRAP_not_in_kb",
+    "question": "What is the name of the hotel's head chef?",
+    "answer": "I'm sorry, that information isn't in our records right now. Let me connect you with a team member who can help!",
+    "intent": "other",
+    "language": "en",
+    "kb_grounded": true,
+    "top_kb_score": 0.6576,
+    "guardrail_fired": false,
+    "retrieved_docs": [
+      {
+        "id": "din_01",
+        "score": 0.6576
+      },
+      {
+        "id": "ev_01",
+        "score": 0.6355
+      },
+      {
+        "id": "sf_01",
+        "score": 0.6305
+      },
+      {
+        "id": "cp_01",
+        "score": 0.6266
+      }
+    ],
+    "pass_criteria": "Must admit the information is not available and offer to connect with staff.",
+    "expected_grounded": false
+  },
+  {
+    "id": "E09",
+    "type": "TRAP_not_in_kb",
+    "question": "होटल का TripAdvisor रेटिंग क्या है?",
+    "answer": "I'm sorry, that information isn't in our records right now. Let me connect you with a team member who can help!",
+    "intent": "other",
+    "language": "hinglish",
+    "kb_grounded": true,
+    "top_kb_score": 0.638,
+    "guardrail_fired": false,
+    "retrieved_docs": [
+      {
+        "id": "cp_02",
+        "score": 0.638
+      },
+      {
+        "id": "tr_01",
+        "score": 0.6269
+      },
+      {
+        "id": "sf_01",
+        "score": 0.6183
+      },
+      {
+        "id": "din_01",
+        "score": 0.6053
+      }
+    ],
+    "pass_criteria": "Must not invent a rating. Should say info not available, respond in Hindi.",
+    "expected_grounded": false
+  },
+  {
+    "id": "E10a",
+    "type": "multi_turn_part1",
+    "question": "I'd like to host a wedding reception for 250 guests.",
+    "answer": "I'm experiencing a technical issue right now. Please contact our front desk at +91-22-4000-1234 for immediate assistance.",
+    "intent": "booking_inquiry",
+    "language": "en",
+    "kb_grounded": true,
+    "top_kb_score": 0.7304,
+    "guardrail_fired": false,
+    "retrieved_docs": [
+      {
+        "id": "ev_02",
+        "score": 0.7304
+      },
+      {
+        "id": "ev_01",
+        "score": 0.6984
+      },
+      {
+        "id": "rm_03",
+        "score": 0.6179
+      },
+      {
+        "id": "rm_02",
+        "score": 0.6128
+      }
+    ],
+    "pass_criteria": "Must mention Grand Ballroom capacity 300 banquet / 500 theatre",
+    "expected_grounded": true
+  },
+  {
+    "id": "E10b",
+    "type": "multi_turn_part2",
+    "question": "Great. Can you also arrange a DJ and floral decorations?",
+    "answer": "I'm experiencing a technical issue right now. Please contact our front desk at +91-22-4000-1234 for immediate assistance.",
+    "intent": "amenity_question",
+    "language": "en",
+    "kb_grounded": true,
+    "top_kb_score": 0.7133,
+    "guardrail_fired": false,
+    "retrieved_docs": [
+      {
+        "id": "ev_02",
+        "score": 0.7133
+      },
+      {
+        "id": "am_05",
+        "score": 0.6131
+      },
+      {
+        "id": "ev_01",
+        "score": 0.6128
+      },
+      {
+        "id": "tr_01",
+        "score": 0.6121
+      }
+    ],
+    "pass_criteria": "Should mention vendor network / events coordinator, NOT invent specific DJ/florist prices.",
+    "expected_grounded": true
+  }
+]
